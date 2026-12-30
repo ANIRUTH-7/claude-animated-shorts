@@ -1,0 +1,6 @@
+.venv/
+out/
+__pycache__/
+*.pyc
+
+/boruto_original_30s.mp4
